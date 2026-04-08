@@ -55,8 +55,7 @@ Built with the vision of future **touchless systems, AI dashboards, and spatial 
 ### 1. Clone the Project
 
 ```bash
-git clone <your-repo-link>
-cd your-project-folder
+git clone <https://github.com/totlaprem/interactive-3d-particle-system.git>
 ```
 
 ### 2. Run Local Server (Important ⚠️)
